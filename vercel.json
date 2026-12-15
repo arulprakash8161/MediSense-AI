@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "frontend": {
+      "root": "frontend",
+      "framework": "vite"
+    },
+    "backend": {
+      "root": "backend",
+      "framework": "express"
+    },
+    "scheduler_backend": {
+      "root": "scheduler_backend",
+      "framework": "fastapi"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/transcribe",
+      "destination": {"service": "backend"}
+    },
+    {
+      "source": "/api/chat",
+      "destination": {"service": "backend"}
+    },
+    {
+      "source": "/api/speak",
+      "destination": {"service": "backend"}
+    },
+    {
+      "source": "/api/voice-turn",
+      "destination": {"service": "backend"}
+    },
+    {
+      "source": "/api/session/(.*)",
+      "destination": {"service": "backend"}
+    },
+    {
+      "source": "/api/companion/(.*)",
+      "destination": {"service": "backend"}
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": {"service": "scheduler_backend"}
+    },
+    {
+      "source": "/(.*)",
+      "destination": {"service": "frontend"}
+    }
+  ]
+}
