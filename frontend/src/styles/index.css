@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #040907;
+    color: #f8fafc;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* MediSense AI Signature Obsidian & Emerald Wave Theme */
+.medisense-bg {
+  background:
+    radial-gradient(circle at 50% 12%, rgba(16, 185, 129, 0.22) 0%, rgba(7, 28, 20, 0.45) 38%, rgba(4, 9, 7, 1) 75%),
+    linear-gradient(180deg, #06150f 0%, #040907 55%, #030705 100%);
+}
+
+/* Home Screen Lavender & Soft Purple Theme (scoped to Home only) */
+.medisense-lavender-bg {
+  background:
+    radial-gradient(circle at 18% 14%, rgba(255, 255, 255, 0.85) 0%, rgba(243, 236, 255, 0) 45%),
+    radial-gradient(circle at 84% 16%, rgba(214, 194, 252, 0.6) 0%, rgba(235, 224, 253, 0) 48%),
+    radial-gradient(circle at 50% 88%, rgba(196, 173, 246, 0.55) 0%, rgba(235, 224, 253, 0) 56%),
+    linear-gradient(180deg, #f4edff 0%, #ebe1fd 48%, #dfd0fa 100%);
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes sirenGlow {
+  0%, 100% {
+    box-shadow: 0 0 22px rgba(239, 68, 68, 0.35), inset 0 0 14px rgba(239, 68, 68, 0.16);
+  }
+  50% {
+    box-shadow: 0 0 38px rgba(239, 68, 68, 0.65), inset 0 0 22px rgba(239, 68, 68, 0.28);
+  }
+}
+
+@keyframes soundBar {
+  0%, 100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 4.5s ease-in-out infinite;
+}
+
+.animate-siren {
+  animation: sirenGlow 2.2s ease-in-out infinite;
+}
+
+.animate-sound-bar {
+  animation: soundBar 0.9s ease-in-out infinite;
+}
+
+/* Integrated Simulation glassmorphism & neon card utilities */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(6, 78, 59, 0.22) 0%,
+    rgba(3, 18, 13, 0.72) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.neon-emerald-border {
+  border: 1.5px solid rgba(52, 211, 153, 0.32);
+  box-shadow:
+    0 0 32px rgba(16, 185, 129, 0.12),
+    inset 0 1px 0 rgba(167, 243, 208, 0.12);
+}
+
+.neon-indigo-border {
+  border: 1.5px solid rgba(129, 140, 248, 0.35);
+  box-shadow:
+    0 0 32px rgba(99, 102, 241, 0.14),
+    inset 0 1px 0 rgba(199, 210, 254, 0.12);
+}
+
+/* Integrated AI Voice Companion animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.65;
+  }
+  70% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+@keyframes dotBounce {
+  0%, 80%, 100% {
+    transform: scale(0.7);
+    opacity: 0.35;
+  }
+  40% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
+
+@keyframes waveDrift {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-3%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes eyeBlink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.animate-wave-drift {
+  animation: waveDrift 12s ease-in-out infinite;
+}
+
+.animate-eye-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eyeBlink 5s ease-in-out infinite;
+}

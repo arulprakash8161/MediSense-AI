@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <rect width="420" height="520" rx="16" fill="#fefce8"/>
+  <rect x="0" y="0" width="420" height="82" rx="16" fill="#064e3b"/>
+  <text x="28" y="38" fill="#ecfdf5" font-family="sans-serif" font-size="22" font-weight="bold">CITY CARE CLINIC</text>
+  <text x="28" y="62" fill="#6ee7b7" font-family="sans-serif" font-size="13">Outpatient Prescription Slip (Sample Mock)</text>
+  <text x="28" y="114" fill="#1e293b" font-family="serif" font-size="36" font-weight="bold">Rx</text>
+  <line x1="28" y1="128" x2="392" y2="128" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="32" y="168" fill="#0f172a" font-family="cursive, sans-serif" font-size="19">1. Tab. Dolo 650mg   1 - 0 - 1   AF x 5d</text>
+  <text x="52" y="194" fill="#475569" font-family="sans-serif" font-size="13">Paracetamol (Oral)</text>
+  <text x="32" y="246" fill="#0f172a" font-family="cursive, sans-serif" font-size="19">2. Syp. Ambroxol 10ml  BD</text>
+  <path d="M275 242 Q295 230 315 245 Q335 256 355 238" stroke="#64748b" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <text x="190" y="268" fill="#dc2626" font-family="sans-serif" font-size="12">[smudged duration &amp; food note]</text>
+  <text x="32" y="318" fill="#0f172a" font-family="cursive, sans-serif" font-size="19">3. Cap. Pantop 40mg   OD   BF x 14d</text>
+  <text x="52" y="344" fill="#475569" font-family="sans-serif" font-size="13">Before first meal</text>
+  <line x1="28" y1="430" x2="392" y2="430" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="240" y="468" fill="#065f46" font-family="cursive, sans-serif" font-size="18">Dr. S. Krishnan</text>
+  <text x="240" y="490" fill="#64748b" font-family="sans-serif" font-size="12">Reg. No. TNMC-44109</text>
+</svg>
